@@ -30,7 +30,7 @@ This project provides an IoT-based solution for monitoring and controlling a gre
 ## Getting Started
 1. **Clone the repository:**
    ```
-   git clone https://github.com/phhonepyaesonemaung/IoT_Based_Green_house_Monitoring_and_Control-.git
+   git clone https://github.com/phhonepyaesonemaung/IoT_Based_Green_house_Monitoring_and_Control.git
    ```
 2. **Open the code:**
    - Use `Arduino_code.ino` for Arduino board setup.
