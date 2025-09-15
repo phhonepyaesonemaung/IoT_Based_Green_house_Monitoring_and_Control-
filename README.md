@@ -60,6 +60,7 @@ This project is licensed under the MIT License. See the `LICENSE` file for detai
 
 ## Author
 - [phhonepyaesonemaung](https://github.com/phhonepyaesonemaung)
+- phonepyaesone433@gmail.com
 
 ## Acknowledgements
 - Arduino Community
